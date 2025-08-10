@@ -1,0 +1,29 @@
+.user-list {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.user-card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+}
+
+.user-card.active {
+  border-color: green;
+  background: #e6ffe6;
+}
+
+.user-card.inactive {
+  border-color: gray;
+  background: #f0f0f0;
+  
+}
+
+.status {
+  color: green;
+  font-weight: bold;
+}
